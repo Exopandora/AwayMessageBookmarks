@@ -4,7 +4,7 @@
     "esbuild": "^0.28.2",
     "esbuild-copy-static-files": "^0.1.0",
     "typescript": "^7.0.2",
-    "zip-a-folder": "^7.0.1"
+    "zip-a-folder": "^7.4.0"
   },
   "scripts": {
     "clean": "npx rimraf ./build",
